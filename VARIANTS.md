@@ -1,5 +1,10 @@
 # Variants considered (rubric: hook / specific / relatable / short)
 
+Coordinator re-screened the ten worker variants against the rubric and
+kept the original winner: it is the only one whose ritual needs nothing
+bought, no weather, and no other person, and its second beat turns a
+silly sock into a small kindness.
+
 1. "Second-Chance Sock Day: wear the odd sock hiding in your drawer and forgive one small thing before lunch." — CHOSEN — crisp name, specific relatable object, doable today, warm second beat. (105 chars)
 2. "Borrowed Sunshine Day: stand in the best patch of light for one minute and do absolutely nothing in it." — Lovely but weather-dependent; celebration is passive. (103 chars)
 3. "Compliment the Houseplant Day: tell your plant one true nice thing, then water yourself too." — Charming; plant owners only, name longer. (92 chars)

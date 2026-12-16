@@ -27,7 +27,7 @@ def main() -> None:
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as handle:
         handle.write(text)
-    print(f"{len(text)} chars")
+    print(f"tiny-holiday entry: {len(text)} chars")
     print(text)
 
 
